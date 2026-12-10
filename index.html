@@ -142,12 +142,14 @@
     /* Roadmap */
     .roadmap { background: var(--surface); border-top: 1px solid var(--line); }
     .track { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-    .track::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--red) 0 33%, var(--line) 33%); }
+    .track::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--red) 0 66%, var(--line) 66%); }
     .step { position: relative; padding-top: 42px; }
     .step::before { content: ""; position: absolute; top: 0; left: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); border: 2px solid var(--sky); }
     .step.now::before { background: var(--red); border-color: var(--red); box-shadow: 0 0 0 6px rgba(188,37,28,.15); }
     .step .when { font: 500 12px "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
     .step.now .when { color: var(--red); }
+    .step.done::before { background: var(--navy); border-color: var(--navy); }
+    .step.done .when { color: var(--navy); }
     .step h3 { font-size: 25px; margin: 10px 0 10px; }
     .step p { margin: 0; color: var(--muted); font-size: 16px; }
 
@@ -176,7 +178,7 @@
       .hero p.lead { margin-left: auto; margin-right: auto; }
       .hero .btns { justify-content: center; }
       .pillars, .cards, .track { grid-template-columns: 1fr; }
-      .track::before { top: 0; bottom: 0; left: 9px; right: auto; width: 2px; height: auto; background: linear-gradient(180deg, var(--red) 0 33%, var(--line) 33%); }
+      .track::before { top: 0; bottom: 0; left: 9px; right: auto; width: 2px; height: auto; background: linear-gradient(180deg, var(--red) 0 66%, var(--line) 66%); }
       .step { padding: 0 0 0 44px; }
       section { padding: 76px 0; }
     }
@@ -298,19 +300,19 @@
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">What's next</span>
-          <h2 id="future-title">Mobile first. Not mobile only.</h2>
-          <p>Our products are mobile apps today. We're expanding into AI-powered solutions and broader technology services, bringing the same practical approach to new problems.</p>
+          <h2 id="future-title">Mobile first. Now beyond mobile.</h2>
+          <p>We started with mobile apps, and they're live today. Now we're building AI-powered tools, with broader technology services to follow. It's the same practical approach, applied to new problems.</p>
         </div>
         <div class="track">
-          <div class="step now">
-            <div class="when">Today</div>
+          <div class="step done">
+            <div class="when">Live</div>
             <h3>Mobile apps</h3>
-            <p>Consumer apps for iOS and Android that help people with everyday tasks.</p>
+            <p>Madzie, Forkenspoon and Farenwide: consumer apps for iOS and Android that help with everyday tasks.</p>
           </div>
-          <div class="step">
-            <div class="when">Next</div>
+          <div class="step now">
+            <div class="when">In development</div>
             <h3>AI solutions</h3>
-            <p>Intelligent tools that take the busywork out of everyday decisions.</p>
+            <p>Bellzie and Spodely: intelligent tools that take the busywork out of making an animated show and marketing a business.</p>
           </div>
           <div class="step">
             <div class="when">Beyond</div>
