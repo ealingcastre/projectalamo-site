@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>projectAlamo — Technology for everyday problems</title>
-  <meta name="description" content="projectAlamo builds practical technology that solves everyday problems. Makers of Madzie, Forkenspoon and Farenwide.">
+  <meta name="description" content="projectAlamo builds practical technology that solves everyday problems. Makers of Madzie, Forkenspoon, Farenwide, Bellzie and Spodely.">
   <meta name="theme-color" content="#1d4779">
   <link rel="canonical" href="https://www.projectalamo.com.au/">
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -12,7 +12,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="projectAlamo — Technology for everyday problems">
-  <meta property="og:description" content="Practical technology that solves everyday problems. Makers of Madzie, Forkenspoon and Farenwide.">
+  <meta property="og:description" content="Practical technology that solves everyday problems. Makers of Madzie, Forkenspoon, Farenwide, Bellzie and Spodely.">
   <meta property="og:url" content="https://www.projectalamo.com.au/">
   <meta property="og:image" content="https://www.projectalamo.com.au/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -142,12 +142,14 @@
     /* Roadmap */
     .roadmap { background: var(--surface); border-top: 1px solid var(--line); }
     .track { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-    .track::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--red) 0 33%, var(--line) 33%); }
+    .track::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--red) 0 66%, var(--line) 66%); }
     .step { position: relative; padding-top: 42px; }
     .step::before { content: ""; position: absolute; top: 0; left: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); border: 2px solid var(--sky); }
     .step.now::before { background: var(--red); border-color: var(--red); box-shadow: 0 0 0 6px rgba(188,37,28,.15); }
     .step .when { font: 500 12px "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
     .step.now .when { color: var(--red); }
+    .step.done::before { background: var(--navy); border-color: var(--navy); }
+    .step.done .when { color: var(--navy); }
     .step h3 { font-size: 25px; margin: 10px 0 10px; }
     .step p { margin: 0; color: var(--muted); font-size: 16px; }
 
@@ -164,7 +166,7 @@
     footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; }
     footer .wordmark { font-size: 20px; color: #fff; }
     footer .wordmark .a { color: var(--coral); }
-    footer nav { display: flex; gap: 22px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 22px; }
     footer nav a { text-decoration: none; }
     footer nav a:hover { color: #fff; }
 
@@ -176,7 +178,7 @@
       .hero p.lead { margin-left: auto; margin-right: auto; }
       .hero .btns { justify-content: center; }
       .pillars, .cards, .track { grid-template-columns: 1fr; }
-      .track::before { top: 0; bottom: 0; left: 9px; right: auto; width: 2px; height: auto; background: linear-gradient(180deg, var(--red) 0 33%, var(--line) 33%); }
+      .track::before { top: 0; bottom: 0; left: 9px; right: auto; width: 2px; height: auto; background: linear-gradient(180deg, var(--red) 0 66%, var(--line) 66%); }
       .step { padding: 0 0 0 44px; }
       section { padding: 76px 0; }
     }
@@ -251,7 +253,7 @@
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Our products</span>
-          <h2 id="products-title">Three apps live, with more to come.</h2>
+          <h2 id="products-title">Three apps live, two more in development.</h2>
           <p>Each projectAlamo product tackles a different part of everyday life.</p>
         </div>
         <div class="cards">
@@ -276,6 +278,20 @@
             <p>Plan each day of your trip, journal along the way, and relive the journey on a map, solo or with friends.</p>
             <span class="link">farenwide.com <span aria-hidden="true">→</span></span>
           </a>
+          <a class="card" href="https://bellzie.com" target="_blank" rel="noopener">
+            <span class="status soon">In development</span>
+            <div class="cat">Animation</div>
+            <h3>Bellzie</h3>
+            <p>A production tool for short animated episode shows. Characters stay on model, sets get reused, and AI only draws between the poses you approve.</p>
+            <span class="link">bellzie.com <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="card" href="https://spodely.com" target="_blank" rel="noopener">
+            <span class="status soon">In development</span>
+            <div class="cat">Marketing</div>
+            <h3>Spodely</h3>
+            <p>Answer ten short steps and get a marketing strategy and core docs you approve, written into a workspace you own.</p>
+            <span class="link">spodely.com <span aria-hidden="true">→</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -284,19 +300,19 @@
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">What's next</span>
-          <h2 id="future-title">Mobile first. Not mobile only.</h2>
-          <p>Our products are mobile apps today. We're expanding into AI-powered solutions and broader technology services, bringing the same practical approach to new problems.</p>
+          <h2 id="future-title">Mobile first. Now beyond mobile.</h2>
+          <p>We started with mobile apps, and they're live today. Now we're building AI-powered tools, with broader technology services to follow. It's the same practical approach, applied to new problems.</p>
         </div>
         <div class="track">
-          <div class="step now">
-            <div class="when">Today</div>
+          <div class="step done">
+            <div class="when">Live</div>
             <h3>Mobile apps</h3>
-            <p>Consumer apps for iOS and Android that help people with everyday tasks.</p>
+            <p>Madzie, Forkenspoon and Farenwide: consumer apps for iOS and Android that help with everyday tasks.</p>
           </div>
-          <div class="step">
-            <div class="when">Next</div>
+          <div class="step now">
+            <div class="when">In development</div>
             <h3>AI solutions</h3>
-            <p>Intelligent tools that take the busywork out of everyday decisions.</p>
+            <p>Bellzie and Spodely: intelligent tools that take the busywork out of making an animated show and marketing a business.</p>
           </div>
           <div class="step">
             <div class="when">Beyond</div>
@@ -326,6 +342,8 @@
         <a href="https://www.madzie.com.au" target="_blank" rel="noopener">Madzie</a>
         <a href="https://www.forkenspoon.com" target="_blank" rel="noopener">Forkenspoon</a>
         <a href="https://www.farenwide.com" target="_blank" rel="noopener">Farenwide</a>
+        <a href="https://bellzie.com" target="_blank" rel="noopener">Bellzie</a>
+        <a href="https://spodely.com" target="_blank" rel="noopener">Spodely</a>
       </nav>
       <span>&copy; <span id="yr">2026</span> projectAlamo. All rights reserved.</span>
     </div>
